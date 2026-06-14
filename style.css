@@ -1,0 +1,116 @@
+.box1{
+	width: 100%;
+	height: 50px;
+	border: 3px solid lime;
+	background-color: rgb(57,167,142);
+}
+.p{
+	color: white;
+	margin-left: 44px;
+}
+.box2{
+	width: 100%;
+	height: 600px;
+	border: 3px solid lime;
+	background-color: rgb(35,49,80);
+}
+.box3{
+	width: 700px;
+	height: 500px;
+	border: 7px solid lime;
+	margin-top: 44px;
+	margin-left: 300px;
+}
+.erku{
+	color: white;
+	/*margin-left: 44px;*/
+	text-align: center;
+}
+.mek{
+	color: lime;
+	/*margin-left: 44px;*/
+	text-align: center;
+}
+.ls{
+	font-size: 64px;
+	margin-left: 120px;
+	margin-top: 44px;
+	color: rgb(0,72,186);
+}
+.lls{
+	font-size: 64px;
+	margin-left: 120px;
+	margin-top: 44px;
+	color: black;
+}
+.ljbs{
+	font-size: 64px;
+	margin-left: 120px;
+	margin-top: 44px;
+	color: black;
+}
+.box4{
+	width: 100%;
+	height: 500px;
+	border: 3px solid lime;
+	background-color: rgb(35,49,80);
+}
+.css{
+	text-align: center;
+	color: white;
+}
+/*.xx{
+	width: 700px;
+	height: 500px;
+	border: 7px solid lime;
+	margin-left: 300px;
+	margin-top: 44px;
+}
+.lysh{
+	font-size: 64px;
+	margin-top: 24px;
+	margin-left: 24px;
+	color: orange;
+}
+.vuyh{
+	color: white;
+	margin-left: 24px;
+}*/
+/*.vuyshh{
+	font-size: 64px;
+	margin-top: 24px;
+	margin-left: 74px;
+}*/
+/*.jch{
+	width: 100px;
+	height: 100px;
+	border: 1px solid;
+}*/
+/*.pk{
+	height: 44px;
+	border: 6px solid lime;
+}
+.pt{
+	height: 100px;
+	border: 6px solid;
+}*/
+
+.xwuysh{
+	text-align: center;
+	font-size: 44px;
+	color: lime;
+}
+
+
+
+.box5{
+	width: 100%;
+	height: 100px;
+	border: 3px solid lime;
+	background-color: rgb(35,49,80);
+}
+.duqk{
+	text-align: center;
+	margin-top: 55px;
+	color: white;
+}
